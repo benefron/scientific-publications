@@ -20,6 +20,9 @@ Conduct an interactive interview with the user to gather deeper context about a 
    - What is the single most important finding or contribution?
    - What is the "story" you want the reader to take away?
    - How does this work change or advance the field?
+   - Is this a **Gap** problem (something not yet known, but that should be) or an **Error** problem (something currently believed that is wrong)?
+   - What is the cost to the reader or the field if this question remains unanswered?
+   - What is the broad opening context, and how does the paper narrow to its specific challenge? *(Maps to OCAR: Opening → Challenge)*
 
    ### Stage 2: Audience & Venue
    - Who is the primary audience (specialists, broad scientific community, clinicians, policymakers)?

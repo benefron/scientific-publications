@@ -36,9 +36,12 @@ Generate a structured template/skeleton for a specific document type within a pr
    ### Journal Article
    ```
    Title, Authors, Affiliations, Abstract, Keywords,
-   Introduction, Methods, Results, Discussion, Conclusion,
-   Acknowledgments, References, Supplementary Materials
+   Introduction [OCAR: Opening → Challenge],
+   Methods [OCAR: Action], Results [OCAR: Action],
+   Discussion [OCAR: Resolution — circles back to Opening],
+   Conclusion, Acknowledgments, References, Supplementary Materials
    ```
+   > **OCAR note**: The Introduction should funnel from broad context (Opening) to a specific knowledge gap (Challenge). The Discussion/Conclusion should resolve the Challenge and return to the Opening’s broader significance.
 
    ### Review Article
    ```
